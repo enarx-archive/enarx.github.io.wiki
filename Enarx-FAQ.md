@@ -7,7 +7,7 @@ The problem we're trying to address is that there are many sensitive workloads t
 You can find a basic introduction here: [Introducing Enarx](https://aliceevebob.wordpress.com/2019/05/07/announcing-enarx/).
 
 ### How do I pronounce "Enarx"?
-The letter "n", then "arks".  En-arks.  Enarx.  Simple
+The letter "n", then "arks".  En-arks.  Enarx.  [Simple]( https://www.youtube.com/watch?v=NKHyqjHqQLU&t=66).
 
 ### What does the word Enarx mean?
 It's almost Latin for "in the citadel" or "within the stronghold".  [Nathaniel McCallum](https://github.com/npmccallum) and [Mike Bursell](https://github.com/MikeCamel), who are ultimately to blame of the project, are both old/ancient language geeks, and wanted a cool name.  We tried lots: some were rubbish, some were taken.  We chose Enarx, which also (luckily) turned out not to be trademark-encumbered. 
