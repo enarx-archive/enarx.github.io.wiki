@@ -3,4 +3,4 @@
 Welcome to the Enarx wiki!
 
 ## Contents
-* FAQ
+* [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ)
