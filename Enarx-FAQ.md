@@ -22,10 +22,10 @@ Everybody.  No: really.  Do you have some sensitive data or processes?  Yes, you
 (2019-06-27) Sadly not.  We're working hard, and we'd love people to work with us.  We hope to be adding more information very soon, to allow you to get started.  If you want more, or something sooner, please feel free to add an [Issue](https://github.com/enarx/enarx.github.io/issues), and we'll see what we can do.
 
 ### What's a TEE?
-A TEE is Trusted Execution Environment.  TEE technology is such a key part of Enarx' architecture that is has its own page: [TEEs (Trusted Execution Environments)](https://github.com/enarx/enarx.github.io/wiki/TEEs-(Trusted-Execution-Environments)).
+A TEE is Trusted Execution Environment.  TEE technology is such a key part of the architecture of Enarx that is has its own page: [TEEs (Trusted Execution Environments)](https://github.com/enarx/enarx.github.io/wiki/TEEs-(Trusted-Execution-Environments)).
 
 ### What's a Keep?
-A Keep is Enarx' word for a TEE instance with all of the Enarx runtime and associated pieces inside it.
+A Keep is the Enarx project's word for a TEE instance with all of the Enarx runtime and associated pieces inside it.
 
 ### Does Red Hat own Enarx?
 No single company or organisation "owns" Enarx.  It's open source software.   Copyright on code is owned by whoever contributes it to the project.  For more information, try [this definition](https://opensource.com/resources/what-open-source) from [Opensource.com](https://opensource.com) or our [license page](https://github.com/enarx/enarx.github.io/blob/master/LICENSE) (spoiler: it's Apache 2.0).
