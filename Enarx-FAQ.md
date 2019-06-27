@@ -10,7 +10,7 @@ You can find a basic introduction here: [Introducing Enarx](https://aliceevebob.
 The letter "n", then "arks".  En-arks.  Enarx.  [Simple]( https://www.youtube.com/watch?v=NKHyqjHqQLU&t=66).
 
 ### What does the word Enarx mean?
-It's almost Latin for "in the citadel" or "within the stronghold".  [Nathaniel McCallum](https://github.com/npmccallum) and [Mike Bursell](https://github.com/MikeCamel), who are ultimately to blame of the project, are both old/ancient language geeks, and wanted a cool name.  We tried lots: some were rubbish, some were taken.  We chose Enarx, which also (luckily) turned out not to be trademark-encumbered. 
+It's almost Latin for "in the citadel" or "within the stronghold".  [Nathaniel McCallum](https://github.com/npmccallum) and [Mike Bursell](https://github.com/MikeCamel), who are ultimately to blame for the project, are both old/ancient language geeks, and wanted a cool name.  We tried lots: some were rubbish, some were taken.  We chose Enarx, which also (luckily) turned out not to be trademark-encumbered. 
 
 ### Is Enarx open source?
 Absolutely.  All of Enarx is, and always will be, open source.  We use the [Apache 2.0 license](https://github.com/enarx/enarx.github.io/blob/master/LICENSE).
@@ -29,6 +29,14 @@ A Keep is the Enarx project's word for a TEE instance with all of the Enarx runt
 
 ### Does Red Hat own Enarx?
 No single company or organisation "owns" Enarx.  It's open source software.   Copyright on code is owned by whoever contributes it to the project.  For more information, try [this definition](https://opensource.com/resources/what-open-source) from [Opensource.com](https://opensource.com) or our [license page](https://github.com/enarx/enarx.github.io/blob/master/LICENSE) (spoiler: it's Apache 2.0).
+
+### Who writes this stuff?
+Well, [Mike Bursell](https://github.com/MikeCamel) wrote quite a lot of this, which is why it's in pristine British English, with the exception of:
+* any typos
+* the few times that [Nathaniel McCallum](https://github.com/npmccallum) pressured him into writing something understandable by broader audiences
+  * (why _can't_ we have **Enarx'** as the possessive for "Enarx"?)
+* the word "LICENSE", which is an important part of the project, and has established meaning within the project hierarchy.
+
 ***
 
 ## To be answered
