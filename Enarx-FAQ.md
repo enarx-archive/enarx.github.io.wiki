@@ -28,7 +28,7 @@ A TEE is Trusted Execution Environment.  TEE technology is such a key part of En
 A Keep is Enarx' word for a TEE instance with all of the Enarx runtime and associated pieces inside it.
 
 ### Does Red Hat own Enarx?
-No single company or organisation "owns" Enarx.  It's open source software.  For more information, try [this definition](https://opensource.com/resources/what-open-source) from [Opensource.com](https://opensource.com) or our [license page](https://github.com/enarx/enarx.github.io/blob/master/LICENSE) (spoiler: it's Apache 2.0).
+No single company or organisation "owns" Enarx.  It's open source software.   Copyright on code is owned by whoever contributes it to the project.  For more information, try [this definition](https://opensource.com/resources/what-open-source) from [Opensource.com](https://opensource.com) or our [license page](https://github.com/enarx/enarx.github.io/blob/master/LICENSE) (spoiler: it's Apache 2.0).
 ***
 
 ## To be answered
