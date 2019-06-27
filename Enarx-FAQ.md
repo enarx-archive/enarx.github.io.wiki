@@ -6,6 +6,12 @@ The problem we're trying to address is that there are many sensitive workloads t
 
 You can find a basic introduction here: [Introducing Enarx](https://aliceevebob.wordpress.com/2019/05/07/announcing-enarx/).
 
+### How do I pronounce "Enarx"?
+The letter "n", then "arks".  En-arks.  Enarx.  Simple
+
+### What does the word Enarx mean?
+It's almost Latin for "in the citadel" or "within the stronghold".  [Nathaniel McCallum](https://github.com/npmccallum) and [Mike Bursell](https://github.com/MikeCamel), who are ultimately to blame of the project, are both old/ancient language geeks, and wanted a cool name.  We tried lots: some were rubbish, some were taken.  We chose Enarx, which also (luckily) turned out not to be trademark-encumbered. 
+
 ### Is Enarx open source?
 Absolutely.  All of Enarx is, and always will be, open source.  We use the [Apache 2.0 license](https://github.com/enarx/enarx.github.io/blob/master/LICENSE).
 
@@ -14,6 +20,9 @@ Everybody.  No: really.  Do you have some sensitive data or processes?  Yes, you
 
 ### Can I use Enarx now?
 (2019-06-27) Sadly not.  We're working hard, and we'd love people to work with us.  We hope to be adding more information very soon, to allow you to get started.  If you want more, or something sooner, please feel free to add an [Issue](https://github.com/enarx/enarx.github.io/issues), and we'll see what we can do.
+
+
+***
 
 ## To be answered
 ### What's a TEE?
