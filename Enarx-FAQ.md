@@ -1,3 +1,4 @@
+![Enarx logo - white on black, a shield with the lower right part as stylised circuit board](https://github.com/enarx/enarx.github.io/blob/master/enarx-black.svg)
 ### What's the point of Enarx?
 The project aim is this:
 * Create a way to create and run "private, fungible, serverless" applications using Trusted Execution Environments (TEEs). In other words, to provide a platform abstraction for TEEs.
