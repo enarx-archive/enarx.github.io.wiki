@@ -28,6 +28,12 @@ A TEE is Trusted Execution Environment.  TEE technology is such a key part of th
 ### What's a Keep?
 A Keep is the Enarx project's word for a TEE instance with all of the Enarx runtime and associated pieces inside it.
 
+### Why not do containers?
+Would it be possible to implement containers within TEEs?  That depends somewhat on the TEE implementation, but the answer is a "kind of yes".  However, when you run containers on a host, the interactions that the container runtime has with the host leak all sorts of information that we really don't want to be making available to it.  One of the design goals of Enarx is to reduce the number of layers that you need to trust, so this isn't a great fit.  We know that containers are great, and one of the interesting sets of questions around Enarx revolves around exactly how you orchestrate Keeps, but whatever that looks like, we won't be doing something which meets the specification for containers, for the reasons outlined above.
+
+### How can I contribute?
+There's not much here yet, and we're working on that.  If you have specific questions, we'd love to hear about them: please create an issue in the [issues database](https://github.com/enarx/enarx.github.io/issues) for Enarx.  Some of us try to hang out on IRC over at #enarx on [freenode](https://freenode.net/), so that's worth a try as well.
+
 ### Does Red Hat own Enarx?
 No single company or organisation "owns" Enarx.  It's open source software.   Copyright on code is owned by whoever contributes it to the project.  For more information, try [this definition](https://opensource.com/resources/what-open-source) from [Opensource.com](https://opensource.com) or our [license page](https://github.com/enarx/enarx.github.io/blob/master/LICENSE) (spoiler: it's Apache 2.0).
 
@@ -40,6 +46,4 @@ Well, [Mike Bursell](https://github.com/MikeCamel) wrote quite a lot of this, wh
 
 ***
 
-## To be answered
-### How can I contribute?
-### Why not do containers?
+
