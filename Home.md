@@ -13,7 +13,7 @@
   * [Trust architecture](https://github.com/enarx/enarx.github.io/wiki/Trust-architecture)
 * Process
   * [Enarx process flow](https://github.com/enarx/enarx.github.io/wiki/Enarx-process-flow)
-* Projects & code (links to github projects external to wiki)
+* Projects & code (links to github projects external to this wiki)
   * [enarx](https://github.com/enarx)
     * [demo](https://github.com/enarx/demo) - A demonstration of running encrypted code in an SEV VM 
     * [flagset](https://github.com/enarx/flagset) - Rust data types and a macro for generating enumeration-based bit flags 
