@@ -28,7 +28,7 @@ Everybody.  No: really.  Do you have some sensitive data or processes?  Yes, you
 A TEE is Trusted Execution Environment.  TEE technology is such a key part of the architecture of Enarx that is has its own page: [TEEs (Trusted Execution Environments)](https://github.com/enarx/enarx.github.io/wiki/TEEs-(Trusted-Execution-Environments)).
 
 ### What's a Keep?
-A Keep is the Enarx project's word for a TEE instance with all of the Enarx runtime and associated pieces inside it.
+A Keep is the Enarx project's term for a TEE instance with all of the Enarx runtime and associated pieces inside it.
 
 ### Why not do containers?
 Would it be possible to implement containers within TEEs?  That depends somewhat on the TEE implementation, but the answer is a "kind of yes".  However, when you run containers on a host, the interactions that the container runtime has with the host leak all sorts of information that we really don't want to be making available to it.  One of the design goals of Enarx is to reduce the number of layers that you need to trust, so this isn't a great fit.  We know that containers are great, and one of the interesting sets of questions around Enarx revolves around exactly how you orchestrate Keeps, but whatever that looks like, we won't be doing something which meets the specification for containers, for the reasons outlined above.
