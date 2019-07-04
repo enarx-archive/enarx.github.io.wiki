@@ -13,7 +13,7 @@ Welcome to the Enarx wiki!
   * [Trust architecture](https://github.com/enarx/enarx.github.io/wiki/Trust-architecture)
 * Process
   * [Enarx process flow](https://github.com/enarx/enarx.github.io/wiki/Enarx-process-flow)
-* [TEEs (Trusted Execution Environments)](https://github.com/enarx/enarx.github.io/wiki/TEEs-(Trusted-Execution-Environments))
+
 
 
 ***
