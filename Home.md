@@ -1,11 +1,10 @@
 ![Stylised shield](https://github.com/enarx/enarx.github.io/blob/master/enarx-black.svg)
 
-Welcome to the Enarx wiki!
-
 ## Contents
 
-* [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ)
-* [Introduction](https://github.com/enarx/enarx.github.io/wiki/Enarx-Introduction)
+* [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ) | [Introduction](https://github.com/enarx/enarx.github.io/wiki/Enarx-Introduction)
+
+***
 
 * Architectural
   * [Components](https://github.com/enarx/enarx.github.io/wiki/Enarx-components)
@@ -14,7 +13,14 @@ Welcome to the Enarx wiki!
   * [Trust architecture](https://github.com/enarx/enarx.github.io/wiki/Trust-architecture)
 * Process
   * [Enarx process flow](https://github.com/enarx/enarx.github.io/wiki/Enarx-process-flow)
-
+* Projects & code (links to github projects external to wiki)
+  * [enarx](https://github.com/enarx)
+    * [demo](https://github.com/enarx/demo) - A demonstration of running encrypted code in an SEV VM 
+    * [flagset](https://github.com/enarx/flagset) - Rust data types and a macro for generating enumeration-based bit flags 
+    * [ketuvim](https://github.com/enarx/ketuvim) - A Safe Rust API for KVM 
+    * [sev](https://github.com/enarx/sev) - A Safe Rust API for managing AMD SEV 
+    * [sevctl](https://github.com/enarx/sevctl) - A CLI utility for managing AMD SEV 
+    * [tlssock](https://github.com/enarx/tlssock) - A library exposing TLS/DTLS sockets using the POSIX networking APIs 
 
 
 ***
