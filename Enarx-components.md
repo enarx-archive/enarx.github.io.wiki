@@ -25,7 +25,7 @@ The attestation processes associated with the various hardware architectures are
 This project actually defines the WASI APIs and manages the attestation for all of the enclaves.  It leverages the Enarx runtime.
 
 ## Enarx runtime
-This project aims to create a reusable engine to do WebAssembly.  
+This project aims to create a reusable engine to do WebAssembly.  See [Enarx runtime](https://github.com/enarx/enarx.github.io/wiki/Enarx-runtime).
 
 ## Management
 This project will allow orchestration and management of workloads into Enarx Keeps.
