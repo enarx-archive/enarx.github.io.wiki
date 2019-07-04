@@ -1,1 +1,1 @@
-![https://github.com/enarx/enarx.github.io/blob/master/simplified-enarx-flow.png](Simplified Enarx process flow)
+![Simplified Enarx process flow](https://github.com/enarx/enarx.github.io/blob/master/simplified-enarx-flow.png)
