@@ -3,9 +3,14 @@
 Welcome to the Enarx wiki!
 
 ## Contents
+
 * [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ)
-* [SEV architectural](https://github.com/enarx/enarx.github.io/wiki/SEV-architectural)
-* [SGX architectural](https://github.com/enarx/enarx.github.io/wiki/SGX-architectural)
+
+* Architectural
+  * [Components](https://github.com/enarx/enarx.github.io/wiki/Enarx-components)
+  * [SEV architectural](https://github.com/enarx/enarx.github.io/wiki/SEV-architectural)
+  * [SGX architectural](https://github.com/enarx/enarx.github.io/wiki/SGX-architectural)
+  * [Trust architecture](https://github.com/enarx/enarx.github.io/wiki/Trust-architecture)
 * [TEEs (Trusted Execution Environments)](https://github.com/enarx/enarx.github.io/wiki/TEEs-(Trusted-Execution-Environments))
 
 ***
