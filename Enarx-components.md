@@ -8,6 +8,8 @@ The following components are relevant or related to Enarx:
 * Developer tools
 * TLSSock
 
+***
+# Core components
 ## Attestation
 An application which is going to run w/in Enarx needs to attest two things:
 1. The hardware enclave.
@@ -18,3 +20,26 @@ From the client’s point of view, the attestation steps of Enarx end up with th
 1. The enclave type and version;
 1. The Enarx version and integrity.
 The attestation processes associated with the various hardware architectures are very different: providing a common mechanism to abstract this is expected to be a major part of the work associated with this project.
+
+## Enarx API & core
+This project actually defines the WASI APIs and manages the attestation for all of the enclaves.  It leverages the Enarx runtime.
+
+## Enarx runtime
+This project aims to create a reusable engine to do WebAssembly.  
+
+## Management
+This project will allow orchestration and management of workloads into Enarx Keeps.
+
+# Related components
+## TLSSock
+The intent of TLSSock is to extend POSIX APIs to support TLS and DTLS natively.  This is not to be used within the enclave: it’s to gather agreement on an API to be put into POSIX.  We hope at some point to go through the standards process so that this is accepted by the industry.  Adoption of TLSSock and associated APIs will enable applications to use the same code both from within and outside the enclave.
+
+Crypto-agility is a strong design requirement, and there is interest in providing implementations of some of the emerging quantum-resistant algorithms (partly as supporting one or more would provide good visibility for the project).
+
+Deemed out-of-scope:
+* IPSec integration - as this operates at the interface level, not the socket level.
+
+Issues for discussion:
+* SNI support
+* GSS-API support
+* Hardware offload support
