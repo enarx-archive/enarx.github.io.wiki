@@ -5,6 +5,7 @@ Welcome to the Enarx wiki!
 ## Contents
 
 * [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ)
+* [Introduction](https://github.com/enarx/enarx.github.io/wiki/Enarx-Introduction)
 
 * Architectural
   * [Components](https://github.com/enarx/enarx.github.io/wiki/Enarx-components)
