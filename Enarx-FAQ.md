@@ -3,7 +3,7 @@
 The project aim is this:
 * Create a way to create and run "private, fungible, serverless" applications using Trusted Execution Environments (TEEs). In other words, to provide a platform abstraction for TEEs.
 
-The problem we're trying to address is that there are many sensitive workloads that you shouldn't entrust to a public cloud to run, or may even have concerns about running on on-premises systems.  TEEs (see below) provide a great opportunity to help secure these workloads, but they're not easy to use.  Enarx aims to make it simple to deploy workloads to a variety of different TEE technologies in the cloud, on your premises or elsewhere, whilst ensuring that your application workload is as secure as possible.  
+The problem we're trying to address is that there are many sensitive workloads that you shouldn't entrust to a public cloud to run, or may even have concerns about running on on-premises systems.  TEEs (see below) provide a great opportunity to help secure these workloads, but they're not easy to use.  Enarx aims to make it simple to deploy workloads to a variety of different TEE technologies in the cloud, on your premises or elsewhere, and to ensure that your application workload is as secure as possible.  
 
 You can find a basic introduction here: [Introducing Enarx](https://aliceevebob.com/2019/05/07/announcing-enarx/).
 
@@ -32,6 +32,9 @@ A Keep is the Enarx project's term for a TEE instance with all of the Enarx runt
 
 ### Why not do containers?
 Would it be possible to implement containers within TEEs?  That depends somewhat on the TEE implementation, but the answer is a "kind of yes".  However, when you run containers on a host, the interactions that the container runtime has with the host leak all sorts of information that we really don't want to be making available to it.  One of the design goals of Enarx is to reduce the number of layers that you need to trust, so this isn't a great fit.  We know that containers are great, and one of the interesting sets of questions around Enarx revolves around exactly how you orchestrate Keeps, but whatever that looks like, we won't be doing something which meets the specification for containers, for the reasons outlined above.
+
+### Is Enarx a host attestation project?
+No.  Enarx uses attestation as part of its workflow, but it is not a host attestation project (like [Keylime](https://github.com/keylime) or [ISECL](https://github.com/intel-secl)). Host attestation projects tackle the issue of trust in the host in a different way to Enarx, by measuring the various layers of the stack - typically at boot-up - to check that they are as expected, and have not been substituted for untrusted pieces.  Enarx aims to remove the need to trust these layers by taking them out of the stack.  We expect both approaches to coexist, at least until TEEs are ubiquitous and people choose to execute all of their workloads in Enarx Keeps!
 
 ### How can I contribute?
 There's not much here yet, and we're working on that.  If you have specific questions, we'd love to hear about them: please create an issue in the [issues database](https://github.com/enarx/enarx.github.io/issues) for Enarx.  Some of us try to hang out on IRC over at #enarx on [freenode](https://freenode.net/), so that's worth a try as well.
