@@ -15,7 +15,7 @@
   * [Enarx process flow](https://github.com/enarx/enarx.github.io/wiki/Enarx-process-flow)
 * Projects & code (links to github projects external to this wiki)
   * [enarx](https://github.com/enarx)
-    * [cipherpipe](https://githbub.com/enarx/cipherpipe)
+    * [cipherpipe](https://githbub.com/enarx/cipherpipe) - Cipherpipe is a wrapper around libc to add the IPPROTO_TLS socket protocol. 
     * [demo](https://github.com/enarx/demo) - A demonstration of running encrypted code in an SEV VM 
     * [flagset](https://github.com/enarx/flagset) - Rust data types and a macro for generating enumeration-based bit flags 
     * [frenetic](https://gibhub.com/enarx/frenetic) -  A library for stackful coroutines with no OS dependencies. 
