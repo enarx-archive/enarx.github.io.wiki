@@ -5,7 +5,7 @@ You will find some information here that aims to make it easier for new comers t
 
 *Note: this page is a work in progress*
 
-## Code
+## Code
 
 To contribute this Github repo, you will need to set up your environment.
 Here are a few pointers to help you do so.
