@@ -18,8 +18,8 @@ Then add it to your Github profile.
 
 On your local machine:
 * If you have not already done so, set your username and email:
- * `git config --global user.name "your name"`
- * `git config --global user.email "your.em@il.test"`
+  * `git config --global user.name "your name"`
+  * `git config --global user.email "your.em@il.test"`
 * Clone your fork locally:
   * `git clone https://github.com/<your_username>/<enarx_repo>`
 * Add an "upstream" remote to your local git repo:
