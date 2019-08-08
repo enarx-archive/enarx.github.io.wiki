@@ -29,7 +29,9 @@ Then add it to your Github profile.
   * `git clone https://github.com/<your_username>/<enarx_repo>`
 * Add an "upstream" remote to your local git repo:
   * `git remote add upstream https://github.com/enarx/<enarx_repo.git>`
-* (To check the remote repositories: `git remote -v`)
+* To check the remote repositories: `git remote -v`
+
+## Working on the code
 * Create a branch for your work:
   * `git checkout -b <your_working_branch>`
 * Make your changes, then add the changed files to the staging area:
@@ -42,10 +44,12 @@ Then add it to your Github profile.
 With this, your code is visible in your personal repo on Github and can be shown to others, for instance.
 
 ## Contributing your code
-Once you feel your code is ready, you can make a request for that code to be reviewed and, if al goes well, merged into the main code base: a Pull Request (or PR).
+When you consider your code to be ready, you can make a request for that code to be reviewed and, if al goes well, merged into the main code base: a Pull Request (or PR).
 
-On Github, go to your personal repo (the one you `git clone`d earlier) and find the branch you worked on. You can see your branches at: https://github.com/<your_username>/<enarx_repo>/branches
+On Github, go to your personal repo (the one you `git clone`d earlier) and find the branch you worked on. You can see your branches at: `https://github.com/<your_username>/<enarx_repo>/branches`.
+
 You can then click on  "New pull pequest".
+
 If your PR includes multiple commits, explain what you are trying to achieve, to give context to the reviewers. If your code fixes a specific issue, mentioning that issue (with \#issue_number) is helpful too.
 Once you are ready, click on "Create pull request".
 
@@ -54,7 +58,7 @@ You have just contributed code to the project, thanks!
 ### How often to commit, how often to make pull requests?
 Our recommendation is to commit incrementally, whether it works or not, and to push it to your *personal* repo.
 
-When your code is at a point at which you're ready to merge it, squash all the "stream of consciousness" commits into a series of logical commits.
+When your code is at a point at which you're ready to merge it, squash all the "stream of consciousness" commits into a series of logical commits. This helps maintain a history of code changes that is both truthfull and readable to others.
 
 
 ## Keeping your code up to date with the project's code
