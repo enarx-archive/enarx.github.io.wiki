@@ -7,16 +7,21 @@ You will find some information here that aims to make it easier for new comers t
 
 ## Code
 
-To contribute this Github repo, you will need to set up your environment.
-Here are a few pointers to help you do so.
+To contribute to this Github repo, you should follow a few recommendations.
 
-On the Github side:
+You will also need to set up your environment if you haven't already done so.
+We'll start with this.
+
+### Environment set up
+Here are a few pointers to help you set up your git envirorment.
+
+#### On the Github side
 * Ensure you have an SSH key set up. If you do not, you can generate one with the following command:
   * `ssh-keygen -t ed25519 -C "$(whoami) on $(hostname), generated on $(date -I)"`
 Then add it to your Github profile.
-* Fork the desired repo on github.com to your user. On a given repo, use the "fork" button at the top right.
+* Fork the desired repo on github.com to your user, to be able to work on your own version of the code before submitting it. On a given repo, use the "fork" button at the top right.
 
-On your local machine:
+#### On your local machine
 * If you have not already done so, set your username and email:
   * `git config --global user.name "your name"`
   * `git config --global user.email "your.em@il.test"`
@@ -34,13 +39,31 @@ On your local machine:
 * Push your change:
   * `git push`
 
-Then, on Github, find your branch and request a Pull Request, so that the code may be reviewed and, if all goes well, merged into the main code base.
+With this, your code is visible in your personal repo on Github and can be shown to others, for instance.
 
-Later, once changes have been made to the Enarx repo:
+## Contributing your code
+Once you feel your code is ready, you can make a request for that code to be reviewed and, if al goes well, merged into the main code base: a Pull Request (or PR).
+
+On Github, go to your personal repo (the one you `git clone`d earlier) and find the branch you worked on. You can see your branches at: https://github.com/<your_username>/<enarx_repo>/branches
+You can then click on  "New pull pequest".
+If your PR includes multiple commits, explain what you are trying to achieve, to give context to the reviewers. If your code fixes a specific issue, mentioning that issue (with \#issue_number) is helpful too.
+Once you are ready, click on "Create pull request".
+
+You have just contributed code to the project, thanks!
+
+### How often to commit, how often to make pull requests?
+Our recommendation is to commit incrementally, whether it works or not, and to push it to your *personal* repo.
+
+When your code is at a point at which you're ready to merge it, squash all the "stream of consciousness" commits into a series of logical commits.
+
+
+## Keeping your code up to date with the project's code
+As the project keeps moving, the code base will change. Once changes have been made to the Enarx repo, to keep your local version of the code up to date:
 * [Sync the fork](https://help.github.com/en/articles/syncing-a-fork):
   * `git fetch upstream`
 * Ensure you are on your master branch:
   * `git checkout master`
 * Make sure your local master branch is up to date with the upstream (that any commits you've made that aren't already in upstream/master are replayed on top of that other branch):
   * `git rebase upstream/master`
-* go on to making changes again on your working branch, committing them etc..
+
+From then on, you can go on to making changes again on your working branch, committing them etc..
