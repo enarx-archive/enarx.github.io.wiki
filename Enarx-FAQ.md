@@ -37,7 +37,7 @@ Would it be possible to implement containers within TEEs?  That depends somewhat
 No.  Enarx uses attestation as part of its workflow, but it is not a host attestation project (like [Keylime](https://github.com/keylime) or [ISECL](https://github.com/intel-secl)). Host attestation projects tackle the issue of trust in the host in a different way to Enarx, by measuring the various layers of the stack - typically at boot-up - to check that they are as expected, and have not been substituted for untrusted pieces.  Enarx aims to remove the need to trust these layers by taking them out of the stack.  We expect both approaches to coexist, at least until TEEs are ubiquitous and people choose to execute all of their workloads in Enarx Keeps!
 
 ### How can I contribute?
-There's not much here yet, and we're working on that.  If you have specific questions, we'd love to hear about them: please create an issue in the [issues database](https://github.com/enarx/enarx.github.io/issues) for Enarx.  Some of us try to hang out on IRC over at #enarx on [freenode](https://freenode.net/), so that's worth a try as well.
+There's not much here yet, and we're working on that.  You can find information on how to get started over at [How to contribute](https://github.com/enarx/enarx.github.io/wiki/How-to-contribute).
 
 ### Does Red Hat own Enarx?
 No single company or organisation "owns" Enarx.  It's open source software.   Copyright on code is owned by whoever contributes it to the project.  For more information, try [this definition](https://opensource.com/resources/what-open-source) from [Opensource.com](https://opensource.com) or our [license page](https://github.com/enarx/enarx.github.io/blob/master/LICENSE) (spoiler: it's Apache 2.0).
