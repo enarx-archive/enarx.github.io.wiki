@@ -3,6 +3,9 @@ The Enarx project welcomes contributions!  You will find some information here t
 
 ## Communicating
 IRC: #enarx on [freenode](https://freenode.net/)
+Issues and bugs: 
+* [project-level](https://github.com/enarx)
+* individual [projects](https://github.com/enarx) via their own issue databases
 
 ## Code
 
