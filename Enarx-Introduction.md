@@ -3,6 +3,8 @@ Enarx is an application deployment system enabling applications to run within Tr
 
 We've known for a long time that we need encryption for data at rest and in transit: Enarx helps you do encryption for data in use.
 
+For press and business questions please contact: [Mike Bursell](mbursell@redhat.com).
+
 ### Use cases and applications
 If you have sensitive data, or you're running sensitive workloads on your premises or in the cloud, then Enarx can help you maintain their confidentiality.  Sectors include: banking & binance; government & public sector; telecommunications; Internet of Things (IoT); health (e.g. HIPAA); customer data (e.g. GDPR); sensitive enterprise functions; defence; Human Rights NGOs.
 
