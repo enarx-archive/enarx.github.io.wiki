@@ -1,9 +1,8 @@
 # Contributing to the Enarx project
-The Enarx project welcomes contributions!
+The Enarx project welcomes contributions!  You will find some information here that aims to make it easier for newcomers to contribute.
 
-You will find some information here that aims to make it easier for new comers to contribute.
-
-*Note: this page is a work in progress*
+## Communicating
+IRC: #enarx on [freenode](https://freenode.net/)
 
 ## Code
 
