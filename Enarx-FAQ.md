@@ -36,6 +36,9 @@ Would it be possible to implement containers within TEEs?  That depends somewhat
 ### Is Enarx a host attestation project?
 No.  Enarx uses attestation as part of its workflow, but it is not a host attestation project (like [Keylime](https://github.com/keylime) or [ISECL](https://github.com/intel-secl)). Host attestation projects tackle the issue of trust in the host in a different way to Enarx, by measuring the various layers of the stack - typically at boot-up - to check that they are as expected, and have not been substituted for untrusted pieces.  Enarx aims to remove the need to trust these layers by taking them out of the stack.  We expect both approaches to coexist, at least until TEEs are ubiquitous and people choose to execute all of their workloads in Enarx Keeps!
 
+### Will Enarx support RT (realtime) execution?
+There are currently no plans for Enarx to support RT execution.  The architecture of TEEs means that it would be difficult to make the sorts of guarantees about timely execution that RT applications require, and doing this on top of another operating system (Linux, the host) is not considered feasible at this time.
+
 ### How can I contribute?
 There's not much here yet, and we're working on that.  You can find information on how to get started over at [How to contribute](https://github.com/enarx/enarx.github.io/wiki/How-to-contribute).
 
