@@ -10,7 +10,7 @@ You can find a basic introduction here: [Introducing Enarx](https://aliceevebob.
 If you like your information presented visually, here's [the problem we're looking to solve](https://github.com/enarx/enarx.github.io/wiki/The-problem-Enarx-is-trying-to-solve).
 
 ### How do I pronounce "Enarx"?
-The letter "n", then "arks".  En-arks.  Enarx.  [Simple]( https://www.youtube.com/watch?v=NKHyqjHqQLU&t=66).
+The way you'd pronounce the letter "n", then "arks".  En-arks.  Enarx.  [Simple]( https://www.youtube.com/watch?v=NKHyqjHqQLU&t=66).
 
 ### What does the word Enarx mean?
 It's almost Latin for "in the citadel" or "within the stronghold".  [Nathaniel McCallum](https://github.com/npmccallum) and [Mike Bursell](https://github.com/MikeCamel), who are ultimately to blame for the project, are both old/ancient language geeks, and wanted a cool name.  We tried lots: some were rubbish, some were taken.  We chose Enarx, which also (luckily) turned out not to be trademark-encumbered. 
