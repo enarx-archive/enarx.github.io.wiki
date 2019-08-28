@@ -21,7 +21,7 @@ It's almost Latin for "in the citadel" or "within the stronghold".  [Nathaniel M
 Absolutely.  All of Enarx is, and always will be, open source.  We use the [Apache 2.0 license](https://github.com/enarx/enarx.github.io/blob/master/LICENSE).
 
 ### Who needs Enarx?
-Everybody.  No: really.  Do you have some sensitive data or processes?  Yes, you do.  So you're a potential Enarx user. See also "[Enarx for…](https://github.com/enarx/enarx.github.io/wiki/Enarx-Introduction#enarx-for-] in the Enarx introduction page.
+Everybody.  No: really.  Do you have some sensitive data or processes?  Yes, you do.  So you're a potential Enarx user. See also "[Enarx for…](https://github.com/enarx/enarx.github.io/wiki/Enarx-Introduction#enarx-for-)" in the Enarx introduction page.
 
 ### Can I use Enarx now?
 (2019-06-27) Sadly not.  We're working hard, and we'd love people to work with us.  We hope to be adding more information very soon, to allow you to get started.  If you want more, or something sooner, please feel free to add an [Issue](https://github.com/enarx/enarx.github.io/issues), and we'll see what we can do.
