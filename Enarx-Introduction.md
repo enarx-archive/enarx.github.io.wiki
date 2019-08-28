@@ -15,7 +15,7 @@ Specific applications which could employ Enarx to increase their security includ
 * [Announcing Enarx](https://aliceevebob.wordpress.com/2019/05/07/announcing-enarx/) - Alice, Eve & Bob - a security blog
 * [Enarx for everyone (a quest)](https://aliceevebob.wordpress.com/2019/08/20/enarx-for-everyone-a-quest/) - Alice, Eve & Bob - a security blog
 
-## Enarx for ...
+## Enarx for …
 ### CISOs
 Enarx is a project which allows you to run applications in the public cloud, on your premises - or wherever else - with significantly reduced and better quantifiable risk.  It uses hardware-based security called "Trust Execution Environments" from CPU manufacturers, and cuts out many of the layers that can be compromised.  The only components that do need to be trusted are fully open source software, which means that they can be examined and audited by industry experts and your own teams.
 
@@ -27,3 +27,7 @@ If you want to run applications that process sensitive data, or which implement 
 
 ### Contributors
 Enarx is an open source project (under the Apache 2.0 licence), and we welcome contributions, whether you are a developer, tester, documentation guru or other enthusiastic bod with an interest in providing a way for the rest of the world to up the security level of the applications they're running with minimal effort.  There are various components to Enarx, including attestation, hypervisor work, uni-kernel and WebAssembly run-time pieces.  We want to provide a simple and flexible framework to allow developers and operations folks to deploy applications to TEEs on any supported platform without recompilation, having to choose an obscure language or write to a particular SDK.  Please have a look around our [github site](https://github.com/enarx) and get in touch if you're in a position to contribute.
+
+
+## Where to next?
+You may want to read the [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ), learn more about [TEEs](https://github.com/enarx/enarx.github.io/wiki/TEEs-(Trusted-Execution-Environments)), look at the [components](https://github.com/enarx/enarx.github.io/wiki/Enarx-components) that make up Enarx, or get a vision of the Enarx [process flow](https://github.com/enarx/enarx.github.io/wiki/Enarx-process-flow).
