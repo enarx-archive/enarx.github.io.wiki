@@ -10,7 +10,7 @@ You can find a basic introduction here: [Introducing Enarx](https://aliceevebob.
 If you like your information presented visually, here's [the problem we're looking to solve](https://github.com/enarx/enarx.github.io/wiki/The-problem-Enarx-is-trying-to-solve).
 
 ### How do I pronounce "Enarx"?
-[Enarx pronunciation guide (British English)](/enarx.mp3)
+[Enarx pronunciation guide (British English)](https://github.com/enarx/enarx.github.io/raw/master/enarx.mp3)
 
 The way you'd pronounce the letter "n", then "arks".  En-arks.  Enarx.  [Simple]( https://www.youtube.com/watch?v=NKHyqjHqQLU&t=66).
 
