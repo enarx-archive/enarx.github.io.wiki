@@ -1,1 +1,1 @@
-[Enarx wiki home](https://github.com/enarx/enarx.github.io/wiki)
+[Enarx wiki home](https://github.com/enarx/enarx.github.io/wiki) · [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ) · [How to contribute](https://github.com/enarx/enarx.github.io/wiki/How-to-contribute) ·
