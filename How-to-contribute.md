@@ -52,7 +52,9 @@ On Github, go to your personal repo (the one you `git clone`d earlier) and find 
 
 You can then click on  "New pull pequest".
 
-If your PR includes multiple commits, explain what you are trying to achieve, to give context to the reviewers. If your code fixes a specific issue, mentioning that issue (with \#issue_number) is helpful too.
+If your PR includes multiple commits, explain what you are trying to achieve, to give context to the reviewers.
+If your code fixes a specific issue, mentioning that issue (with \#issue_number) is helpful too. Doing so — by effectively saying something such as: "Fixes #123" — will close the corresponding issue when your PR is accepted.
+
 Once you are ready, click on "Create pull request".
 
 You have just contributed code to the project, thanks!
