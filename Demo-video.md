@@ -1,8 +1,8 @@
 Here is a short demo video of an early build of core Enarx functionality in action.
 
 In this example, you can see a Keep being initiated using AMD SEV and executing a simple addition.
+
 [![Enarx SEV demo video](https://github.com/enarx/enarx.github.io/blob/master/enarv-SEV-demo-video-thumbnail.png)](https://raw.githubusercontent.com/enarx/enarx.github.io/master/enarx-SEV-demo-video.webm)
-(link to video)
 
 # Where to next?
 For more information about Enarx, please refer to the [introduction](https://github.com/enarx/enarx.github.io/wiki/Enarx-Introduction) or the [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ)
