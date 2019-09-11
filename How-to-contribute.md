@@ -1,5 +1,7 @@
 # Contributing to the Enarx project
-The Enarx project welcomes contributions!  You will find some information here that aims to make it easier for newcomers to contribute.
+The Enarx project welcomes contributions!
+
+You will find some information here that aims to make it easier for newcomers to contribute.
 
 ## Communicating
 IRC: #enarx on [freenode](https://freenode.net/)
@@ -11,10 +13,12 @@ Issues and bugs:
 
 To contribute to this Github repo, you should follow a few recommendations.
 
-You will also need to set up your environment if you haven't already done so.
-We'll start with this.
+### Coding style
+We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, plese refer to [documentation on this subject](/Coding-style.md).
 
 ### Environment set up
+You will also need to set up your environment if you haven't already done so.
+
 Here are a few pointers to help you set up your git envirorment.
 
 #### On the Github side
