@@ -14,7 +14,7 @@ Issues and bugs:
 To contribute to this Github repo, you should follow a few recommendations.
 
 ### Coding style
-We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, plese refer to [documentation on this subject](/Coding-style.md).
+We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, plese refer to our [documentation on this subject](https://github.com/enarx/enarx.github.io/wiki/Coding-style).
 
 ### Environment set up
 You will also need to set up your environment if you haven't already done so.
