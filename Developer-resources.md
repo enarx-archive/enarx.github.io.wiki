@@ -1,4 +1,4 @@
-On this page you will find information for$ developers interested in technical details about how Enarx works, how the project is developped and how to contribute to development.
+On this page you will find information for developers interested in technical details about how Enarx works, how the project is developped and how to contribute to development.
 
 - [Enarx components](https://github.com/enarx/enarx.github.io/wiki/Enarx-components)
 - [Enarx trust architecture](https://github.com/enarx/enarx.github.io/wiki/Trust-architecture)
