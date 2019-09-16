@@ -13,5 +13,8 @@ Comments should be complete sentences with proper grammar.
 
 They should describe both What is the code doing and why it is doing it.
 
+## Semantic versioning
+Enarx uses [semantic versioning](https://semver.org/).
+
 # Where to next?
 To read more about contributing in general, please read our guide on [how to contribute](/https://github.com/enarx/enarx.github.io/wiki/How-to-contribute).
