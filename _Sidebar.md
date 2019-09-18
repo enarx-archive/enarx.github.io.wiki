@@ -22,3 +22,7 @@
 
 #### Library & Further Reading
 - [Library](https://github.com/enarx/enarx.github.io/wiki/Library-%E2%80%93-further-reading)
+
+#### Further resources
+- [Logo](https://github.com/enarx/enarx.github.io/wiki/Logo)
+
