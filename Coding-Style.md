@@ -22,7 +22,7 @@ The Enarx project prefers the use of **descriptive variable names that give an i
 ## Formatting
 In keeping with our general policy on Rust guidelines outlined above, **we expect all code submitted to the repository to conform to the [Rust formatting guidelines](https://github.com/rust-dev-tools/fmt-rfcs/blob/master/guide/guide.md)**. All Enarx repositories enforce this requirement as a gating test for new pull requests.
 
-Fortunately, this is an easy requirement to satisfy using [Rustfmt](https://github.com/rust-lang/rustfmt), Rust's official formatting tool. If not already installed, you can add it using `rustup component add rustfmt`. You can run it on any crate by running `cargo fmt` in a crate's root (the same directory that contains `Cargo.toml`).
+Fortunately, this is an easy requirement to satisfy using [`rustfmt`](https://github.com/rust-lang/rustfmt), Rust's official formatting tool. If not already installed, you can add it using `rustup component add rustfmt`. You can run it on any crate by running `cargo fmt` in a crate's root (the same directory that contains `Cargo.toml`).
 
 ## Commit etiquette
 Pull requests to Enarx repositories should contain **logical commits**. In other words, commits should only contain changes relevant to one feature or component of the code. This helps repositories maintain a coherent and understandable history of code changes.
