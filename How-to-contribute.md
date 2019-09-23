@@ -44,8 +44,9 @@ Then add it to your Github profile.
   * `git add <file>` (or `git add -a` to take into account all modified files, including deletions)
 * Commit your changes:
   * `git commit -m "commit message here"`
-* Push your change:
+* Push your changes:
   * `git push`
+* If this is your first commit on your new branch, you will need to create the new branch remotely before pushing to it. This can all be done in one command with: `git push --set-upstream origin <your-branch>name`. Git should suggest this as a command when a regular push fails.
 
 With this, your code is visible in your personal repo on Github and can be shown to others, for instance.
 
@@ -54,7 +55,7 @@ When you consider your code to be ready, you can make a request for that code to
 
 On Github, go to your personal repo (the one you `git clone`d earlier) and find the branch you worked on. You can see your branches at: `https://github.com/<your_username>/<enarx_repo>/branches`.
 
-You can then click on  "New pull pequest".
+You can then click on  "New pull request".
 
 If your PR includes multiple commits, explain what you are trying to achieve, to give context to the reviewers.
 If your code fixes a specific issue, mentioning that issue (with \#issue_number) is helpful too. Doing so — by effectively saying something such as: "Fixes #123" — will close the corresponding issue when your PR is accepted.
