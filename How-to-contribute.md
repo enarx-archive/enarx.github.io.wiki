@@ -46,7 +46,7 @@ Then add it to your Github profile.
   * `git commit -m "commit message here"`
 * Push your changes:
   * `git push`
-* If this is your first commit on your new branch, you will need to create the new branch remotely before pushing to it. This can all be done in one command with: `git push --set-upstream origin <your-branch>name`. Git should suggest this as a command when a regular push fails.
+* If this is your first commit on your new branch, you will need to create the new branch remotely before pushing to it. This can all be done in one command with: `git push --set-upstream origin <your-branch-name>`. Git should suggest this as a command when a regular push fails.
 
 With this, your code is visible in your personal repo on Github and can be shown to others, for instance.
 
