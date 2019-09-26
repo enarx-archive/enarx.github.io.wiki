@@ -10,7 +10,7 @@ If you have sensitive data, or you're running sensitive workloads on your premis
 
 Specific applications which could employ Enarx to increase their security include: code execution on "at risk" hosts (e.g. automotive use, set-top boxes, Edge deployments, mobile security assets); sensitive configuration (e.g. firewall or networking); cryptographic key management (e.g. key generation, PKCS#11 key stores); logging; payment processing; policy management; proprietary algorithms (e.g. banking algorithms, big data); personal identifiable data processing (e.g. for GDPR protection or healthcare apps); remote agents (e.g. auditing or logging functions); software builds; security protocol termination points (e.g. TLS, IPSec).
 
-## Running Enarx
+### Running Enarx
 (2019-09-01) Enarx is currently still being built and it is not yet possible to run it. We're working hard on it and we'd love people to work with us. We hope to be adding more information very soon, to allow you to get started.
 
 ### Resources
