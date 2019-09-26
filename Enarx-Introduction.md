@@ -10,12 +10,15 @@ If you have sensitive data, or you're running sensitive workloads on your premis
 
 Specific applications which could employ Enarx to increase their security include: code execution on "at risk" hosts (e.g. automotive use, set-top boxes, Edge deployments, mobile security assets); sensitive configuration (e.g. firewall or networking); cryptographic key management (e.g. key generation, PKCS#11 key stores); logging; payment processing; policy management; proprietary algorithms (e.g. banking algorithms, big data); personal identifiable data processing (e.g. for GDPR protection or healthcare apps); remote agents (e.g. auditing or logging functions); software builds; security protocol termination points (e.g. TLS, IPSec).
 
+## Running Enarx
+(2019-09-01) Enarx is currently still being built and it is not yet possible to run it. We're working hard on it and we'd love people to work with us. We hope to be adding more information very soon, to allow you to get started.
+
 ### Resources
 * [Trust no-one, run everywhere - introducing Enarx](https://next.redhat.com/2019/08/16/trust-no-one-run-everywhere-introducing-enarx/) - now + Next - a Red Hat blog
 * [Announcing Enarx](https://aliceevebob.wordpress.com/2019/05/07/announcing-enarx/) - Alice, Eve & Bob - a security blog
 * [Enarx for everyone (a quest)](https://aliceevebob.wordpress.com/2019/08/20/enarx-for-everyone-a-quest/) - Alice, Eve & Bob - a security blog
 
-## Enarx for …
+## Enarx for…
 ### CISOs
 Enarx is a project which allows you to run applications in the public cloud, on your premises - or wherever else - with significantly reduced and better quantifiable risk.  It uses hardware-based security called "Trust Execution Environments" from CPU manufacturers, and cuts out many of the layers that can be compromised.  The only components that do need to be trusted are fully open source software, which means that they can be examined and audited by industry experts and your own teams.
 
