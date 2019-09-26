@@ -24,7 +24,7 @@ Absolutely.  All of Enarx is, and always will be, open source.  We use the [Apac
 Everybody.  No: really.  Do you have some sensitive data or processes?  Yes, you do.  So you're a potential Enarx user. See also "[Enarx for…](https://github.com/enarx/enarx.github.io/wiki/Enarx-Introduction#enarx-for-)" in the Enarx introduction page.
 
 ### Can I use Enarx now?
-(2019-06-27) Sadly not.  We're working hard, and we'd love people to work with us.  We hope to be adding more information very soon, to allow you to get started.  If you want more, or something sooner, please feel free to add an [Issue](https://github.com/enarx/enarx.github.io/issues), and we'll see what we can do.
+(2019-09-01) Sadly not.  We're working hard, and we'd love people to work with us.  We hope to be adding more information very soon, to allow you to get started.  If you want more, or something sooner, please feel free to add an [Issue](https://github.com/enarx/enarx.github.io/issues), and we'll see what we can do.
 
 ### What's a TEE?
 A TEE is Trusted Execution Environment.  TEE technology is such a key part of the architecture of Enarx that is has its own page: [TEEs (Trusted Execution Environments)](https://github.com/enarx/enarx.github.io/wiki/TEEs-(Trusted-Execution-Environments)).
