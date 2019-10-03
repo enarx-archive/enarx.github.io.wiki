@@ -5,6 +5,7 @@
 - [Demo video](https://github.com/enarx/enarx.github.io/wiki/Demo-Video)
 - [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ)
 - [The problem Enarx is trying to solve, in one picture](https://github.com/enarx/enarx.github.io/wiki/The-problem-Enarx-is-trying-to-solve,-in-one-picture)
+- [Design principles](https://github.com/enarx/enarx.github.io/wiki/Design-principles)
 - [Enarx trust architecture](https://github.com/enarx/enarx.github.io/wiki/Trust-architecture)
 
 #### Technical details
