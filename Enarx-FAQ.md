@@ -6,7 +6,7 @@ The problem we're trying to address is that there are many sensitive workloads t
 
 You can find a basic introduction here: [Introducing Enarx](https://aliceevebob.com/2019/05/07/announcing-enarx/).
 
-If you like your information presented visually, here's [the problem we're looking to solve](https://github.com/enarx/enarx.github.io/wiki/The-problem-Enarx-is-trying-to-solve).
+If you like your information presented visually, here's [the problem we're looking to solve](https://github.com/enarx/enarx.github.io/wiki/The-problem-Enarx-is-trying-to-solve,-in-one-picture).
 
 ### How do I pronounce "Enarx"?
 [Enarx pronunciation guide (British English)](https://github.com/enarx/enarx.github.io/raw/master/enarx.mp3)
