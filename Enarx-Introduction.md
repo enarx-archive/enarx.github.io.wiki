@@ -5,6 +5,8 @@ We've known for a long time that we need encryption for data at rest and in tran
 
 For press and business questions please contact: [Mike Bursell](mbursell@redhat.com).
 
+Enarx was accepted as a sandbox project in the [Confidential Computing Consortium][https://confidentialcomputing.io/] on 2019-10-31.
+
 ### Use cases and applications
 If you have sensitive data, or you're running sensitive workloads on your premises or in the cloud, then Enarx can help you maintain their confidentiality.  Sectors include: banking & binance; government & public sector; telecommunications; Internet of Things (IoT); health (e.g. HIPAA); customer data (e.g. GDPR); sensitive enterprise functions; defence; Human Rights NGOs.
 
