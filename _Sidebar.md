@@ -18,7 +18,7 @@
 
 #### Contributing & Development
 - [How to contribute](https://github.com/enarx/enarx.github.io/wiki/How-to-contribute)
-- [Developer resources](https://github.com/enarx/enarx.github.io/wiki/Develeoper-Resources)
+- [Developer resources](https://github.com/enarx/enarx.github.io/wiki/Developer-Resources)
 - [Coding style](https://github.com/enarx/enarx.github.io/wiki/Coding-Style)
 
 #### Library & Further Reading
