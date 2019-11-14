@@ -38,3 +38,5 @@ Please have a look at the [How to contribute](https://github.com/enarx/enarx.git
 
 ## Where to next?
 You may want to read the [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ), learn more about [TEEs](https://github.com/enarx/enarx.github.io/wiki/TEEs-(Trusted-Execution-Environments)), look at the [components](https://github.com/enarx/enarx.github.io/wiki/Enarx-components) that make up Enarx, or get a vision of the Enarx [process flow](https://github.com/enarx/enarx.github.io/wiki/Enarx-process-flow).
+
+Want to chat with us? Join our Gitter channel: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
