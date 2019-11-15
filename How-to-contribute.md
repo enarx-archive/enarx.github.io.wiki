@@ -4,9 +4,9 @@ The Enarx project welcomes contributions!
 You will find some information here that aims to make it easier for newcomers to contribute.
 
 ## Communicating
-We are moving to Gitter for general conversations to allow for different rooms and fully logged conversations.  You'll find us here.
+We are moving to **Gitter** for general conversations to allow for different rooms and fully logged conversations.  You'll find us here.
 
-Gitter: [https://gitter.im/enarx/](https://gitter.im/enarx/)
+**Gitter**: [https://gitter.im/enarx/](https://gitter.im/enarx/)
 
 IRC (may be quiet): #enarx on [freenode](https://freenode.net/)
 
