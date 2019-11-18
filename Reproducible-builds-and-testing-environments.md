@@ -4,6 +4,7 @@
   - Running an [AMT check](https://github.com/mjg59/mei-amt-check) on the NUC7CJYH produces the result `Error: Management Engine refused connection. This probably means you don't have AMT`
 - Are there other NUC models that support SGX2?
 - Are SGX features accessible from a VM?
+  - There is some [experimental support](https://01.org/intel-software-guard-extensions/sgx-virtualization) for this
 
 ### Testing static binary for SGX
 - We need a Linux kernel with these patches: https://lkml.org/lkml/2019/10/28/772
