@@ -16,7 +16,7 @@ IRC (currently experimentally bridged to Gitter, via matrix): #enarx on [freenod
 
 ## Code
 
-To contribute to this Github repo, you should follow a few recommendations.
+To contribute to the Enarx repos, you should follow a few recommendations.
 
 ### Coding style
 We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, plese refer to our [documentation on this subject](https://github.com/enarx/enarx.github.io/wiki/Coding-style).
@@ -24,7 +24,7 @@ We adhere to upstream Rust coding style guidelines. For more information about t
 ### Environment set up
 You will also need to set up your environment if you haven't already done so.
 
-Here are a few pointers to help you set up your git envirorment.
+Here are a few pointers to help you set up your git environment.
 
 #### On the Github side
 * Ensure you have an SSH key set up. If you do not, you can generate one with the following command:
