@@ -10,8 +10,7 @@ We are moving to **Gitter** for general conversations to allow for different roo
 
 IRC (currently experimentally bridged to Gitter, via matrix): #enarx on [freenode](https://freenode.net/)
 
-
-Issues and bugs: 
+## Issues and bugs
 * View our project-level [kanban board](https://github.com/orgs/enarx/projects/1)
 * Or individual [projects](https://github.com/enarx) via their own issue databases
 
