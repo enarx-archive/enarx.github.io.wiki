@@ -4,8 +4,9 @@ The Enarx project welcomes contributions!
 You will find some information here that aims to make it easier for newcomers to contribute.
 
 ## Communicating
-We are moving to **Gitter** for general conversations to allow for different rooms and fully logged conversations.  You'll find us here.
-[![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+We are moving to **Gitter** for general conversations to allow for different rooms and fully logged conversations. 
+
+You'll find us here: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 IRC (currently experimentally bridged to Gitter, via [matrix](https://matrix.to/#/!vFlmPpXiSVPXcOgLvz:matrix.org?via=matrix.org)): #enarx on [freenode](https://freenode.net/)
 
