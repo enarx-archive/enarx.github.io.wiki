@@ -52,7 +52,7 @@ Well, [Mike Bursell](https://github.com/MikeCamel) wrote quite a lot of this, wh
 * the few times that [Nathaniel McCallum](https://github.com/npmccallum) pressured him into writing something understandable by broader audiences
   * (why _can't_ we have **Enarx'** as the possessive for "Enarx"?)
 * the word "LICENSE", which is an important part of the project, and has established meaning within the project hierarchy.
-* the bits written by [axel simon](https://github.com/axelsimon), which in less-than-pristine hybrid English (and usually of lower entertainemnt value).
+* the bits written by [axel simon](https://github.com/axelsimon), which are in less-than-pristine hybrid English (and usually of lower entertainment value).
 
 ***
 
