@@ -30,3 +30,5 @@ Enarx is an application deployment system enabling applications to run within Tr
 Gitter chat: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 IRC: #enarx on [freenode](https://freenode.net/)
+
+We have weekly meetings on Thursdays at 1100-1200 EST (typically 1600-1700 GMT, 1700-1800 CET), using Bluejeans: [https://bluejeans.com/567757956](https://bluejeans.com/567757956). Everybody is welcome.
