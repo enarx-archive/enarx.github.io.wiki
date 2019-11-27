@@ -6,7 +6,13 @@ Enarx is an application deployment system enabling applications to run within Tr
 * [FAQ](https://github.com/enarx/enarx.github.io/wiki/Enarx-FAQ) | [Introduction](https://github.com/enarx/enarx.github.io/wiki/Enarx-Introduction)
 
 ***
+Gitter chat: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
+IRC: #enarx on [freenode](https://freenode.net/)
+
+We have weekly meetings on Thursdays at 1100-1200 EST (typically 1600-1700 GMT, 1700-1800 CET), using Bluejeans: [https://bluejeans.com/567757956](https://bluejeans.com/567757956). Everybody is welcome.
+
+***
 * Architectural
   * [Components](https://github.com/enarx/enarx.github.io/wiki/Enarx-components)
   * [SEV architectural](https://github.com/enarx/enarx.github.io/wiki/SEV-architectural)
@@ -24,11 +30,3 @@ Enarx is an application deployment system enabling applications to run within Tr
     * [sev](https://github.com/enarx/sev) - A Safe Rust API for managing AMD SEV 
     * [sevctl](https://github.com/enarx/sevctl) - A CLI utility for managing AMD SEV 
     * [tlssock](https://github.com/enarx/tlssock) - A library exposing TLS/DTLS sockets using the POSIX networking APIs 
-
-
-***
-Gitter chat: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
-
-IRC: #enarx on [freenode](https://freenode.net/)
-
-We have weekly meetings on Thursdays at 1100-1200 EST (typically 1600-1700 GMT, 1700-1800 CET), using Bluejeans: [https://bluejeans.com/567757956](https://bluejeans.com/567757956). Everybody is welcome.
