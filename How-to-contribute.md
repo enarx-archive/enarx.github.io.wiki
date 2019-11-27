@@ -10,6 +10,9 @@ You'll find us here: [![Gitter](https://badges.gitter.im/enarx/community.svg)](h
 
 IRC (currently experimentally bridged to Gitter, via [matrix](https://matrix.to/#/!vFlmPpXiSVPXcOgLvz:matrix.org?via=matrix.org)): #enarx on [freenode](https://freenode.net/)
 
+## Weekly meetings
+We have weekly external meetings on Thursdays at 1100-1200 EST (typically 1600-1700 GMT, 1700-1800 CET), using Bluejeans: [https://bluejeans.com/567757956](https://bluejeans.com/567757956). Everybody is welcome.  If you'd like to join, and this time doesn't work for you, please tell us, and we'll try to arrange times that work for more people.
+
 ## Issues and bugs
 * View our project-level [kanban board](https://github.com/orgs/enarx/projects/1)
 * Or individual [projects](https://github.com/enarx) via their own issue databases
