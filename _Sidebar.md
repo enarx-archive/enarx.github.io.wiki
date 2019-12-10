@@ -15,13 +15,12 @@
 - [Trusted Execution Environments (TEEs)](https://github.com/enarx/enarx.github.io/wiki/TEEs-(Trusted-Execution-Environments))
   - [SEV](https://github.com/enarx/enarx.github.io/wiki/SEV-architectural)
   - [SGX](https://github.com/enarx/enarx.github.io/wiki/SGX-architectural)
-- [Build & Dev Environment](https://github.com/enarx/enarx.github.io/wiki/Reproducible-builds-and-testing-environments)
 
 #### Contributing & Development
 - [How to contribute](https://github.com/enarx/enarx.github.io/wiki/How-to-contribute)
 - [Developer resources](https://github.com/enarx/enarx.github.io/wiki/Developer-Resources)
 - [Coding style](https://github.com/enarx/enarx.github.io/wiki/Coding-Style)
-- [Reproducible builds and testing environments](https://github.com/enarx/enarx.github.io/wiki/Reproducible-builds-and-testing-environments)
+- [Reproducible builds and dev/testing environments](https://github.com/enarx/enarx.github.io/wiki/Reproducible-builds-and-testing-environments)
 
 #### Library & Further Reading
 - [Library](https://github.com/enarx/enarx.github.io/wiki/Library-%E2%80%93-further-reading)
