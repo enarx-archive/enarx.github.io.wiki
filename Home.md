@@ -10,7 +10,7 @@ Gitter chat: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://g
 
 IRC: #enarx on [freenode](https://freenode.net/)
 
-We have daily stand-up meetings at 0930-1000 EST (typically 1430-1500 GMT, 1530-1600 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066).  Everybody is welcome.
+We have daily stand-up meetings at 0930-1000 EST (typically 1430-1500 GMT, 1530-1600 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066). Issues grooming happens on Wednesdays. Everybody is welcome.
 
 ***
 * Architectural

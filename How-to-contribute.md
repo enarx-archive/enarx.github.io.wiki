@@ -12,7 +12,7 @@ IRC (currently experimentally bridged to Gitter, via [matrix](https://matrix.to/
 
 ## Meetings
 
-We have daily stand-up meetings at 0930-1000 EST (typically 1430-1500 GMT, 1530-1600 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066).  Everybody is welcome.
+We have daily stand-up meetings at 0930-1000 EST (typically 1430-1500 GMT, 1530-1600 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066). Issues grooming happens on Wednesdays. Everybody is welcome.
 
 ## Issues and bugs
 * View our project-level [kanban board](https://github.com/orgs/enarx/projects/1)
