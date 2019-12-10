@@ -21,6 +21,7 @@
 - [How to contribute](https://github.com/enarx/enarx.github.io/wiki/How-to-contribute)
 - [Developer resources](https://github.com/enarx/enarx.github.io/wiki/Developer-Resources)
 - [Coding style](https://github.com/enarx/enarx.github.io/wiki/Coding-Style)
+- [Reproducible builds and testing environments](https://github.com/enarx/enarx.github.io/wiki/Reproducible-builds-and-testing-environments)
 
 #### Library & Further Reading
 - [Library](https://github.com/enarx/enarx.github.io/wiki/Library-%E2%80%93-further-reading)
