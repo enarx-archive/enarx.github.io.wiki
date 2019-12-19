@@ -17,6 +17,9 @@
   - [SEV](https://github.com/enarx/enarx.github.io/wiki/SEV-architectural)
   - [SGX](https://github.com/enarx/enarx.github.io/wiki/SGX-architectural)
 
+#### Use cases
+- [Use cases](https://github.com/enarx/enarx.github.io/wiki/Use-cases)
+
 #### Contributing & Development
 - [How to contribute](https://github.com/enarx/enarx.github.io/wiki/How-to-contribute)
 - [Developer resources](https://github.com/enarx/enarx.github.io/wiki/Developer-Resources)
