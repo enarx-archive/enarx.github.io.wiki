@@ -7,6 +7,7 @@
 - [The problem Enarx is trying to solve, in one picture](https://github.com/enarx/enarx.github.io/wiki/The-problem-Enarx-is-trying-to-solve,-in-one-picture)
 - [Design principles](https://github.com/enarx/enarx.github.io/wiki/Design-principles)
 - [Enarx trust architecture](https://github.com/enarx/enarx.github.io/wiki/Trust-architecture)
+- [Enarx In-Depth Presentation Slides](https://github.com/enarx/enarx.github.io/wiki/In-depth-Project-Presentation-(slides))
 
 #### Technical details
 - [Enarx runtime](https://github.com/enarx/enarx.github.io/wiki/Enarx-runtime)
@@ -15,6 +16,9 @@
 - [Trusted Execution Environments (TEEs)](https://github.com/enarx/enarx.github.io/wiki/TEEs-(Trusted-Execution-Environments))
   - [SEV](https://github.com/enarx/enarx.github.io/wiki/SEV-architectural)
   - [SGX](https://github.com/enarx/enarx.github.io/wiki/SGX-architectural)
+
+#### Use cases
+- [Use cases](https://github.com/enarx/enarx.github.io/wiki/Use-cases)
 
 #### Contributing & Development
 - [How to contribute](https://github.com/enarx/enarx.github.io/wiki/How-to-contribute)
