@@ -11,8 +11,8 @@ You'll find us here: [![Gitter](https://badges.gitter.im/enarx/community.svg)](h
 IRC (currently experimentally bridged to Gitter, via [matrix](https://matrix.to/#/!vFlmPpXiSVPXcOgLvz:matrix.org?via=matrix.org)): #enarx on [freenode](https://freenode.net/)
 
 ## Meetings
-
 We have daily stand-up meetings at 0930-1000 EST (typically 1430-1500 GMT, 1530-1600 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066). Issues grooming happens on Wednesdays. Everybody is welcome.
+NOTE: there will be no meetings between 23 December 2019 and 3 January 2020. Meetings will resume on 6 January 2020.
 
 ## Issues and bugs
 * View our project-level [kanban board](https://github.com/orgs/enarx/projects/1)
